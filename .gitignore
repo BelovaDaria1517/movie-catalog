@@ -1,0 +1,11 @@
+﻿/vendor/
+/var/
+/node_modules/
+/.env
+/.env.local
+/.env.*.local
+/config/secrets/
+/phpunit.xml
+.phpunit.result.cache
+/composer.lock
+/public/bundles/

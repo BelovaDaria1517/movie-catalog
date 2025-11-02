@@ -1,0 +1,28 @@
+﻿{% extends \"base.html.twig\" %}
+
+{% block title %}Список фильмов - Movie Catalog{% endblock %}
+
+{% block content %}
+    <h1>Список фильмов</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Название</th>
+                <th>Год выпуска</th>
+                <th>Действия</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for movie in movies %}
+            <tr>
+                <td>{{ movie.title }}</td>
+                <td>{{ movie.year }}</td>
+                <td>
+                    <a href=\"/movies/{{ movie.id }}\" class=\"btn\">Подробнее</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

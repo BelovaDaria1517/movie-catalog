@@ -1,0 +1,24 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ movie.title }}{% endblock %}
+
+{% block body %}
+    <div class="card">
+        <div class="card-header">
+            <h1 class="card-title">🎬 {{ movie.title }}</h1>
+        </div>
+        <div class="card-body">
+            <p class="card-text"><strong> Год выпуска:</strong> {{ movie.year }}</p>
+            <p class="card-text"><strong> Описание:</strong> {{ movie.description }}</p>
+            
+            <div class="mt-4">
+                <a href="{{ path('movies_index') }}" class="btn btn-secondary">
+                    ← Назад к списку фильмов
+                </a>
+                <a href="{{ path('movies_random') }}" class="btn btn-info">
+                     Другой случайный фильм
+                </a>
+            </div>
+        </div>
+    </div>
+{% endblock %}
